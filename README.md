@@ -13,3 +13,9 @@ Hands-on evaluation of Code0, developer problem research, product improvement pr
 3. [Feature Proposals](Task%203%20-%20Feature%20Proposals)
 4. [Product Requirements Document](Task%204%20-%20Product%20Requirements/PRD_Graph_Navigation.md)
 
+## Assessment Summary
+
+[Read the Complete Assessment Summary](Assessment_Summary.md)
+
+A consolidated overview of my product exploration, findings, research, feature proposals and PRD, including my earlier TurfTrack evaluation.
+
