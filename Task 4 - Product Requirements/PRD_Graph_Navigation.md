@@ -48,6 +48,25 @@ These limitations can make navigation less convenient, particularly when develop
 - Changing the existing repository indexing mechanism.
 - Team-wide bookmark sharing.
 - Introducing new AI models or providers.
+## 5. Target Personas
+
+### 5.1 Developer New to a Codebase
+
+A developer joining a new project or exploring an unfamiliar open-source repository. They need to understand the project structure, identify important modules and navigate dependencies without spending too much time manually exploring files.
+
+Clear repository filtering and descriptive graph grouping controls would help them understand the codebase more efficiently.
+
+### 5.2 Experienced Developer
+
+A developer working across large projects or multiple repositories. They frequently investigate dependencies, assess the impact of changes and revisit important modules during development.
+
+Consistent repository filtering and module bookmarking would help them navigate relevant code and reduce repetitive exploration.
+
+### 5.3 Technical Lead
+
+A technical lead responsible for understanding system architecture, reviewing changes and helping team members navigate the codebase.
+
+A clearer dependency graph would help them explain module relationships, investigate architectural dependencies and support developer onboarding.
 ## 6. User Stories
 
 | No. | User Story |
