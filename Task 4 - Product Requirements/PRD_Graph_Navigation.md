@@ -32,22 +32,23 @@ These limitations can make navigation less convenient, particularly when develop
 
 ## 4. Product Scope
 
+The proposal focuses on improving the existing graph navigation experience in Code0 while retaining its current functionality.
+
 ### In Scope
 
-- Improvements to the existing repository filter.
-- Descriptive graph grouping labels.
+- Consistent repository filtering.
+- Clear and descriptive graph grouping labels.
 - Improved grouping control interaction.
-- Module bookmark creation and removal.
-- Repository-specific bookmark persistence.
-- Navigation to bookmarked modules.
+- Creating and removing module bookmarks.
+- Saving bookmarks across sessions.
+- Quick navigation to bookmarked modules.
 
 ### Out of Scope
 
-- Redesigning the entire graph interface.
-- Introducing a new dependency detection algorithm.
-- Changing the existing repository indexing mechanism.
-- Team-wide bookmark sharing.
-- Introducing new AI models or providers.
+- Changes to the existing dependency detection and indexing mechanisms.
+- Sharing bookmarks across team members.
+
+The aim is to make the existing graph easier to navigate rather than introduce major architectural changes.
 ## 5. Target Personas
 
 ### 5.1 Developer New to a Codebase
